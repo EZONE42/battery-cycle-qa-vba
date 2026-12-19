@@ -1,5 +1,7 @@
 # Cell Cycle QA Automation (Excel VBA)
 
+> *One-click Excel VBA tool that merges, validates, judges and reports Li-ion cell cycle-life test data — cross-checked cell-by-cell against an independent Python implementation (0 mismatches).*
+
 2차전지 셀 사이클 수명시험 데이터를 버튼 한 번으로 취합, 검증, 판정, 보고하는 Excel VBA 도구이다.
 LG화학 K-뉴딜 아카데미 2기 VBA 활용 과제로 제작했고, 실제 장비 출력과 유사한 더미데이터로 구현과 검증을 진행했다.
 
